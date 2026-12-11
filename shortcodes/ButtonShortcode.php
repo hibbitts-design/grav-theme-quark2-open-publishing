@@ -21,6 +21,15 @@ class ButtonShortcode extends Shortcode
             $buttonclasses = $sc->getParameter('classes', $sc->getBbCode());
             $buttonlabel = $sc->getParameter('label', $sc->getBbCode());
 
+            // A link to a page of this site (/course/modules/week-1) starts from the site's own folder, as Grav does
+            // for Markdown links, so it works when Grav is installed in a folder such as /my-site
+            if (!empty($buttonurl) && str_starts_with($buttonurl, '/') && !str_starts_with($buttonurl, '//')) {
+                $siteFolder = $this->grav['uri']->rootUrl(false);
+                if ($siteFolder !== '' && $buttonurl !== $siteFolder && !str_starts_with($buttonurl, $siteFolder . '/')) {
+                    $buttonurl = $siteFolder . $buttonurl;
+                }
+            }
+
             if (empty($buttonsize)) {
                 $buttonsize = "btn";
             } else {
