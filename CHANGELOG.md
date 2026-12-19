@@ -1,3 +1,9 @@
+# v1.2.21
+## XX/XX/2026
+
+1. [](#improved)
+    * Accordion sections written with the [details] shortcode (such as pages moved from Docsify) get the same inner spacing as accordion pages
+
 # v1.2.20
 ## 12/11/2026
 

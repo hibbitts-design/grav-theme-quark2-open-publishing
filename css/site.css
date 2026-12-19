@@ -877,6 +877,16 @@ body.in-course [id] {
     padding: 0.25rem 1.125rem 1.125rem;
 }
 
+/* sections written with the [details] shortcode have no .accordion-body, so their text gets the same space */
+/* (matches everything in a section except its title and an .accordion-body) */
+.accordion-section > :not(summary):not(.accordion-body) {
+    margin-inline: 1.125rem;
+}
+
+.accordion-section > :last-child:not(summary):not(.accordion-body) {
+    margin-bottom: 1.125rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
     .accordion-section > summary::after {
         transition: none;
