@@ -899,6 +899,28 @@ i.fa + a {
     margin-left: 0.3em;
 }
 
+/* pages moved from Docsify can colour text with Docsify's --theme-color (such as a workshop's large icon),
+   so it's the site's accent colour here */
+:root {
+    --theme-color: var(--q2-accent);
+}
+
+/* a Markdown checklist (- [ ] Bookmark this site) shows its checkboxes without list bullets, as in Docsify */
+.task-list-item {
+    list-style: none;
+}
+
+.task-list-item > input[type="checkbox"] {
+    margin-inline-end: 0.4em;
+}
+
+/* the checkboxes are read-only (disabled), which Pico shows half-faded; a full-strength muted border keeps them
+   clearly visible (over 3:1 against the page) */
+.task-list-item > input[type="checkbox"]:disabled {
+    opacity: 1;
+    border-color: var(--q2-text-muted);
+}
+
 /* RSS Feeds page (Open Matter's rssfeeds page type) */
 .rss-feed-item {
     padding-block: 1.25rem;

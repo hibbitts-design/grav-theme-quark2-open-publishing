@@ -3,6 +3,8 @@
 
 1. [](#improved)
     * Accordion sections written with the [details] shortcode (such as pages moved from Docsify) get the same inner spacing as accordion pages
+    * A large icon coloured with Docsify's theme colour (such as on a workshop moved from Docsify) shows in the site's accent colour
+    * Markdown checklists show clearly visible checkboxes, without list bullets
 
 # v1.2.20
 ## 12/11/2026
